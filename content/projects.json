@@ -246,6 +246,20 @@
     "screenshotMobile": "/screenshots/mariu-y-nacho-mobile.webp"
   },
   {
+    "slug": "rocio-y-juan",
+    "cliente": "Rocío & Juan",
+    "tipo": "Invitación digital de boda",
+    "cat": "Invitaciones",
+    "stack": "Next.js · Supabase · RSVP",
+    "anio": "2026",
+    "dominio": "rocio-y-juan.vercel.app",
+    "desc": "Invitación digital de boda con sobre de apertura, historia de la pareja, ubicaciones de ceremonia y celebración, cuenta atrás, itinerario del día, lista de regalos, sugerencias de canciones con votación y confirmación de asistencia.",
+    "formato": "vertical",
+    "screenshot": "/screenshots/rocio-y-juan.webp",
+    "embeddable": true,
+    "screenshotMobile": "/screenshots/rocio-y-juan-mobile.webp"
+  },
+  {
     "slug": "jules-and-pabs",
     "cliente": "Julieta & Pablo",
     "tipo": "Invitación digital de boda",
